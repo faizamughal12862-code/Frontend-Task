@@ -1,0 +1,75 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+    margin: 12px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+.card {
+    width: 300px;
+    height: 380px;
+    background-color: rgba(198, 199, 196, 0.552);
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.display {
+    background-color: rgb(0, 0, 0);
+    border-radius: 15px;
+    width: 260px;
+    height: 100px;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 30px;
+    overflow: auto;
+
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 10px;
+
+}
+
+.buttonStyle {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 15px;
+    justify-content: space-around;
+}
+
+button {
+    background-color: cadetblue;
+    padding: 12px;
+    border-radius: 12px;
+    color: black;
+    text-align: center;
+    font-weight: bolder;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.071);
+    border: transparent;
+}
+
+button:hover {
+    background: linear-gradient(to bottom right, rgb(69, 192, 222), rgb(227, 215, 81));
+    border-color: rgb(1, 1, 2);
+    box-shadow: none;
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.198);
+}
